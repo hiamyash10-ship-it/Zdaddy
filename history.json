@@ -135517,58 +135517,6 @@
   "url": "https://www.google.com/travel/flights?q=Flights%20from%20HKT%20to%20DEL%20on%202027-01-23%20one%20way",
   "points": [
    {
-    "t": "2026-09-04T06:31:15+00:00",
-    "min": 24588,
-    "best": {
-     "price": 24588,
-     "airlines": [
-      "Thai AirAsia",
-      "Thai AirAsia X"
-     ],
-     "stops": 1,
-     "depart": "11:45",
-     "arrive": "19:50",
-     "duration_min": 355,
-     "route": "HKT \u2192 DMK \u2192 DEL"
-    },
-    "offers": [
-     {
-      "price": 24588,
-      "airlines": [
-       "Thai AirAsia",
-       "Thai AirAsia X"
-      ],
-      "stops": 1,
-      "depart": "11:45",
-      "arrive": "19:50",
-      "duration_min": 355,
-      "route": "HKT \u2192 DMK \u2192 DEL"
-     },
-     {
-      "price": 28321,
-      "airlines": [
-       "IndiGo"
-      ],
-      "stops": 0,
-      "depart": "22:40",
-      "arrive": "02:00",
-      "duration_min": 290,
-      "route": "HKT \u2192 DEL"
-     },
-     {
-      "price": 34164,
-      "airlines": [
-       "China Southern"
-      ],
-      "stops": 1,
-      "depart": "23:20",
-      "arrive": "20:15",
-      "duration_min": 625,
-      "route": "HKT \u2192 CAN \u2192 DEL"
-     }
-    ]
-   },
-   {
     "t": "2026-09-04T09:26:46+00:00",
     "min": 24607,
     "best": {
@@ -163972,6 +163920,56 @@
      },
      {
       "price": 37310,
+      "airlines": [
+       "THAI"
+      ],
+      "stops": 1,
+      "depart": "09:05",
+      "arrive": "14:45",
+      "duration_min": 355,
+      "route": "HKT \u2192 BKK \u2192 DEL"
+     }
+    ]
+   },
+   {
+    "t": "2026-12-20T04:58:52+00:00",
+    "min": 26185,
+    "best": {
+     "price": 26185,
+     "airlines": [
+      "IndiGo"
+     ],
+     "stops": 1,
+     "depart": "12:35",
+     "arrive": "19:50",
+     "duration_min": 375,
+     "route": "HKT \u2192 BLR \u2192 DEL"
+    },
+    "offers": [
+     {
+      "price": 26185,
+      "airlines": [
+       "IndiGo"
+      ],
+      "stops": 1,
+      "depart": "12:35",
+      "arrive": "19:50",
+      "duration_min": 375,
+      "route": "HKT \u2192 BLR \u2192 DEL"
+     },
+     {
+      "price": 32683,
+      "airlines": [
+       "Air India"
+      ],
+      "stops": 0,
+      "depart": "07:35",
+      "arrive": "11:00",
+      "duration_min": 295,
+      "route": "HKT \u2192 DEL"
+     },
+     {
+      "price": 39798,
       "airlines": [
        "THAI"
       ],
